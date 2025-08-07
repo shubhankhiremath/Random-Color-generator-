@@ -1,0 +1,33 @@
+h1{
+    text-align: center;
+}
+
+#btn{
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    background-color: #f1356d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.centre{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    height: 100vh;
+    padding: 20px;
+    
+}
+#color{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    width: 80vh;
+    background-color: #f0f0f0 ;  
+    border: 2px solid #221d1e;
+}
